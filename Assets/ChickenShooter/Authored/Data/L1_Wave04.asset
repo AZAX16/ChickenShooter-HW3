@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aa23def6f6f692f384a0a3d2e9767b1, type: 3}
+  m_Name: L1_Wave04
+  m_EditorClassIdentifier: ChickenShooter.Runtime::ChickenShooter.WaveDataSO
+  kind: 0
+  actorPrefab: {fileID: 9214955278740348897, guid: 573121fd7ed0b7d519def1fe14732837, type: 3}
+  count: 14
+  moveSpeed: 3.285
+  fireInterval: 2.6339998
+  health: 3
+  formation: 0
+  waypoints:
+  - {x: -0.6, y: 6.1}
+  - {x: 1.7, y: 1.3}
+  diverFraction: 0.12
+  roosterPrefab: {fileID: 0}
+  roosterHealth: 4
+  roosterDelay: 2.2
+  roosterWindup: 2
+  roosterDiveSpeed: 5.4
+  roosterDiveSpread: 0.6
+  flankSides: 1
+  flankCountPerSide: 2
+  flankDelay: 3.8
+  flankTelegraph: 1.46
+  flankSweepSpeed: 4.3
+  flankDiveSpeed: 4.75
+  flankCenterDivers: 1
+  tacticsPresetApplied: 1

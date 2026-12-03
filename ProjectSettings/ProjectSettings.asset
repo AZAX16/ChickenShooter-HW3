@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 30
+  productGUID: 1a5345ef2078436b9d97006d2a8bab71
+  companyName: P-yawn
+  productName: Chicken Shooter
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 800
+  defaultScreenWidthWeb: 1280
+  defaultScreenHeightWeb: 800
+  m_ActiveColorSpace: 1
+  runInBackground: 1
+  resizableWindow: 1
+  fullscreenMode: 3
+  activeInputHandler: 1

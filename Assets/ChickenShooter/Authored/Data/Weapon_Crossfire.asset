@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8bc11785d547f122a66cf0eeb21ba70, type: 3}
+  m_Name: Weapon_Crossfire
+  m_EditorClassIdentifier: ChickenShooter.Runtime::ChickenShooter.WeaponDataSO
+  displayName: Crossfire
+  icon: {fileID: 21300000, guid: f38aa85e2c051971e988c7499b72a6fa, type: 3}
+  shotPrefab: {fileID: 257559645068425480, guid: 74bc1c00f83d9fc3d8ce0c4e188b9bb0, type: 3}
+  damage: 1
+  speed: 15.1
+  interval: 0.205
+  offsets:
+  - {x: -0.22500001, y: 0.35}
+  - {x: -0.075, y: 0.35}
+  - {x: 0.075, y: 0.35}
+  - {x: 0.22500001, y: 0.35}
+  angles:
+  - 12
+  - 0
+  - 0
+  - -12

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403462cd1d3f7877e9d4352ee2ae8a7c, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: ChickenShooter.Runtime::ChickenShooter.LevelDataSO
+  stageNumber: 1
+  sceneName: Level1
+  theme: EARTH ORBIT
+  skyColor: {r: 0.025, g: 0.05, b: 0.101, a: 1}
+  music: {fileID: 8300000, guid: 14f50605b14bfeff886dfaa90a13e74d, type: 3}
+  rounds:
+  - {fileID: 11400000, guid: cdbcbccaf9b2743769a1190332c85fa4, type: 2}
+  - {fileID: 11400000, guid: 18566ef29192ade538e21a9d8657d6b9, type: 2}
+  - {fileID: 11400000, guid: d18962db81031107b82dbc004885765a, type: 2}
+  - {fileID: 11400000, guid: baa4508bbad02e22c9aa7003c22ad7fa, type: 2}
+  - {fileID: 11400000, guid: 0e513e73e0cc2986a93a0972a208e353, type: 2}
+  bossPrefab: {fileID: 1242188241198252230, guid: 2030df18a83065c7b92a6f0abbb12b26, type: 3}
+  bossHealth: 105

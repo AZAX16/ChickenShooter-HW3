@@ -1,0 +1,5 @@
+{
+  "name": "ChickenShooter.Runtime",
+  "rootNamespace": "ChickenShooter",
+  "references": ["Unity.InputSystem", "UnityEngine.UI"]
+}

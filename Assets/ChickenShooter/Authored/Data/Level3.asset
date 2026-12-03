@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403462cd1d3f7877e9d4352ee2ae8a7c, type: 3}
+  m_Name: Level3
+  m_EditorClassIdentifier: ChickenShooter.Runtime::ChickenShooter.LevelDataSO
+  stageNumber: 3
+  sceneName: Level3
+  theme: DEEP GALAXY
+  skyColor: {r: 0.055, g: 0.023, b: 0.106, a: 1}
+  music: {fileID: 8300000, guid: 5b330e4f4afedee24aa9b6cc3a70c5db, type: 3}
+  rounds:
+  - {fileID: 11400000, guid: a80aa866998955dc38eb2dfcb0eed617, type: 2}
+  - {fileID: 11400000, guid: 85e5093e8e51fac29bf5c274ebd796e8, type: 2}
+  - {fileID: 11400000, guid: 12d768d6d6b810d97912b6aa0e9d4745, type: 2}
+  - {fileID: 11400000, guid: 49db4540a20a9d4d5937cfd01fce6d21, type: 2}
+  - {fileID: 11400000, guid: 6d73cf1ccdce54866b989ce62b3e8029, type: 2}
+  - {fileID: 11400000, guid: e2db49a5b6e69fc12a16a4ceb677f672, type: 2}
+  - {fileID: 11400000, guid: cb7c959add401a1a5bd0a427b9fa9530, type: 2}
+  - {fileID: 11400000, guid: 190c89cf31f50c36ba56d27da9946ed4, type: 2}
+  - {fileID: 11400000, guid: 94cb231f4963eaeb48236bd9863a7ef9, type: 2}
+  - {fileID: 11400000, guid: 46ed68996beb392a38c11ce778ddb214, type: 2}
+  bossPrefab: {fileID: 5688126661891692337, guid: 55835b21a4169d0d3a2043ca547d9a55, type: 3}
+  bossHealth: 300

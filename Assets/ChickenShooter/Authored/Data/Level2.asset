@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403462cd1d3f7877e9d4352ee2ae8a7c, type: 3}
+  m_Name: Level2
+  m_EditorClassIdentifier: ChickenShooter.Runtime::ChickenShooter.LevelDataSO
+  stageNumber: 2
+  sceneName: Level2
+  theme: JOVIAN BELT
+  skyColor: {r: 0.086, g: 0.038, b: 0.074, a: 1}
+  music: {fileID: 8300000, guid: 936e6b68895db74098c5080e8028655c, type: 3}
+  rounds:
+  - {fileID: 11400000, guid: e22ffc0ddd2a07b7386e4f6d8b3da728, type: 2}
+  - {fileID: 11400000, guid: 6fcb05c4b3471f932985a0f2ce9c3b91, type: 2}
+  - {fileID: 11400000, guid: bd35b6c175bebb1f2866f500ffc02f41, type: 2}
+  - {fileID: 11400000, guid: 9b850d4eaacf6ba2abc10b5af3a8cdd6, type: 2}
+  - {fileID: 11400000, guid: 58397dacb8f222ae1be66c5623ca7800, type: 2}
+  - {fileID: 11400000, guid: eb8a8c3db718f6505bbaa8996c7b180c, type: 2}
+  - {fileID: 11400000, guid: f4ab211141f7509fda152d47027f99b9, type: 2}
+  bossPrefab: {fileID: 6871409424743672237, guid: a80388f920fe713708dc35fc3977be89, type: 3}
+  bossHealth: 195

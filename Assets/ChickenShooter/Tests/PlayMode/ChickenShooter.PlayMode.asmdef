@@ -1,0 +1,8 @@
+{
+  "name": "ChickenShooter.PlayMode",
+  "references": ["ChickenShooter.Runtime", "UnityEngine.TestRunner"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}
