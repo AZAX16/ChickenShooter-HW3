@@ -24,7 +24,7 @@
 
 - **PDF page 4, direct conflict.** Gift upgrades reach power level 6 by owner decision. The brief caps them at level 3.
 - **PDF page 5, strict-reading risk.** Ordinary formations enter from above. The telegraphed flank squads enter from the sides.
-- **PDF pages 3 and 6, missing or unverified.** Validation and the Windows build passed. Visual and readability checks, both Unity test suites, native Windows smoke testing and Git publication are pending. The official course ignore file is installed. See [verification](Verification.md) for the local status and steps.
+- **PDF pages 3 and 6, missing or unverified.** Validation and the Windows build passed. Both Unity test suites passed on Linux. Native Windows smoke testing is pending. The official course ignore file is installed and the source is available in the public repository. See [verification](Verification.md) for the local status and steps.
 
 ## V4.2 tactics
 - Wave 2: interrupt the marked Rooster during the crow countdown; a synchronized dive must not occur. Retry without interrupting, verify the group dives and survivors return.

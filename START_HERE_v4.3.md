@@ -16,6 +16,6 @@ For a fresh install, extract both full archives to the same folder, open Unity 6
 ## Remaining HW3 differences
 - **Confirmed:** Gifts still upgrade through tier 6, while the PDF caps gift upgrades at 3. This was left unchanged on request.
 - **Strict-reading risk:** Regular formations still enter from the top, but the added flank squads still enter from the left/right edges. A strict all-enemies-from-the-top interpretation would flag those squads. Their behavior was left unchanged.
-- **Submission work, not design conflicts:** The course-provided Git ignore file is in place. Unity validation and the Windows x86_64 build passed on the Linux desktop Editor. Public Git publication, Test Runner results, native Windows playtesting and runtime captures for the report remain pending.
+- **Submission work, not design conflicts:** The course-provided Git ignore file is in place. Unity validation and the Windows x86_64 build passed on the Linux desktop Editor. The Unity project is published on the public `main` branch. Unity Test Runner passed 30 Edit Mode and 5 Play Mode tests on Linux. Native Windows playtesting remains pending. [Public GitHub repository](https://github.com/AZAX16/ChickenShooter-HW3).
 
 The shipped campaign remains 5/7/10 rounds with the same HP, patterns, six tiers, input, loot and boss fights.
